@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Register User</title>
+  </head>
+  <body>
+    <h1>Register User</h1>
+    <form action="register_result.html" method="post">
+      <p>First name: <input type="text" name="fname" maxlength="50" required></p>
+      <p>Middle name: <input type="text" name="mname" maxlength="50"></p>
+      <p>Last name: <input type="text" name="lname" maxlength="50" required></p>
+      <p>Age: <input type="Age" name="email" maxlength="254" required></p>
+      <p>Email: <input type="email" name="email" maxlength="254" required></p>
+      <p>Sex:
+        <select name="sex">
+          <option value="">(not given)</option>
+          <option value="M">M</option>
+          <option value="F">F</option>
+          <option value="N">NA / Prefer not to say</option>
+        </select>
+      </p>
+      <p>Birth date: <input type="date" name="dob"></p>
+      <p>Genre: <input type="text" name="genre" maxlength="64" required></p>
+      <p>IP address: <input type="text" name="ip_addr" maxlength="16"></p>
+      <p>Operating system: <input type="text" name="os" maxlength="70"></p>
+      <p><input type="submit" value="Register"></p>
+    </form>
+    <p><a href="index.html">Back to menu</a></p>
+  </body>
+</html>

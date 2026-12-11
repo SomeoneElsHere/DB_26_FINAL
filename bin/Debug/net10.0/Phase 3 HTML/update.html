@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Update or Delete User</title>
+  </head>
+  <body>
+    <h1>Update or Delete User</h1>
+    <form action="update_result.html" method="post">
+      <p>Existing user email: <input type="email" name="existing_email" maxlength="254" required></p>
+
+      <p>Action:
+        <input type="radio" name="action" value="update" checked> Update
+        <input type="radio" name="action" value="delete"> Delete user and all related data
+      </p>
+
+      <h2>New values (update only; leave blank to keep current)</h2>
+      <p>First name: <input type="text" name="fname" maxlength="50"></p>
+      <p>Middle name: <input type="text" name="mname" maxlength="50"></p>
+      <p>Last name: <input type="text" name="lname" maxlength="50"></p>
+      <p>Age: <input type="Age" name="email" maxlength="254"></p>
+      <p>Sex:
+        <select name="sex">
+          <option value="">(no change)</option>
+          <option value="M">M</option>
+          <option value="F">F</option>
+          <option value="N">NA / Prefer not to share</option>
+        </select>
+      </p>
+      <p>Birth date: <input type="date" name="dob"></p>
+      <p>Genre: <input type="text" name="genre" maxlength="64"></p>
+      <p>Connecting IP address: <input type="text" name="ip_addr" maxlength="16"></p>
+      <p>Operating system used: <input type="text" name="os" maxlength="70"></p>
+      <p><input type="submit" value="Submit"></p>
+    </form>
+    <p><a href="index.html">Back to menu</a></p>
+  </body>
+</html>
